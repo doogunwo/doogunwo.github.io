@@ -10,7 +10,7 @@ thumbnail: https://velog.velcdn.com/images/doogunwo/post/2bd304f3-4814-46f5-a893
 ---
 대규모 모델에서는 GPU 메모리(VRAM)가 학습과 추론의 제약이 된다. 오프로딩은 CPU 메모리와 스토리지를 활용해 이 제약을 완화하지만, 데이터 이동과 추가 연산 비용을 함께 고려해야 한다.
 
-이번 글에서는 속도와 메모리 용량 사이의 절충를 다루는 논문들을 정리한다. 아래 논문들을 바탕으로 내용을 구성했다.
+이번 글에서는 속도와 메모리 용량 사이의 절충을 다루는 논문들을 정리한다. 아래 논문들을 바탕으로 내용을 구성했다.
 
 * ZeRO-Offload: Democratizing Billion-Scale Model Training
 * FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU
